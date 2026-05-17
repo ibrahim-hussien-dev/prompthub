@@ -1,0 +1,6 @@
+Username: ahmed
+Prompt Title: YouTube Script Writer
+Category: Content Writing
+
+Prompt:
+Write a full YouTube video script about the topic I give you. Include a hook in the first 10 seconds, three main sections, and a strong call to action at the end.

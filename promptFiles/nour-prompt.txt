@@ -1,0 +1,6 @@
+Username: nour
+Prompt Title: Study Plan Generator
+Category: Learning
+
+Prompt:
+Create a 4-week study plan for the subject I provide. Break it into daily sessions, include revision days, and suggest resources for each topic.

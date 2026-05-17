@@ -1,0 +1,12 @@
+{
+  "name": "prompthub-ai",
+  "version": "1.0.0",
+  "description": "A mini AI prompt sharing platform built with pure Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["nodejs", "prompt", "ai", "lab"],
+  "author": "",
+  "license": "ISC"
+}

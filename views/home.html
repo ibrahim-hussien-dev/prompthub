@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromptHub AI - Home</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    {{HEADER}}
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover and Share<br><span class="gradient-text">AI Prompts</span></h1>
+            <p>A community-driven library of the best AI prompts for coding, writing, marketing, and more.</p>
+            <a href="/share" class="btn-primary">Share Your Prompt</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <h2 class="section-title">Browse Categories</h2>
+        <div class="cards-grid">
+            <div class="category-card">
+                <span class="cat-icon">💻</span>
+                <h3>Coding</h3>
+                <p>Prompts to help you write, debug, and explain code faster.</p>
+            </div>
+            <div class="category-card">
+                <span class="cat-icon">⚡</span>
+                <h3>Productivity</h3>
+                <p>Stay organized and get more done with smart prompts.</p>
+            </div>
+            <div class="category-card">
+                <span class="cat-icon">✍️</span>
+                <h3>Content Writing</h3>
+                <p>Generate blog posts, captions, and articles with ease.</p>
+            </div>
+            <div class="category-card">
+                <span class="cat-icon">📣</span>
+                <h3>Marketing</h3>
+                <p>Create compelling copy, ads, and campaign ideas.</p>
+            </div>
+            <div class="category-card">
+                <span class="cat-icon">📚</span>
+                <h3>Learning</h3>
+                <p>Study smarter with AI-powered explanations and quizzes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shared Prompts Section (cards are generated dynamically by the server) -->
+    <section class="featured">
+        <h2 class="section-title">Shared Prompts</h2>
+        <div class="cards-grid">
+            {{PROMPTS}}
+        </div>
+    </section>
+
+    {{FOOTER}}
+
+    <script src="/main.js"></script>
+</body>
+</html>

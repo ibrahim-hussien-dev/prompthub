@@ -1,0 +1,6 @@
+Username: sara
+Prompt Title: Python Bug Fixer
+Category: Coding
+
+Prompt:
+Here is my Python code. Find all the bugs, explain what each bug is, and give me the fixed version of the code with comments.

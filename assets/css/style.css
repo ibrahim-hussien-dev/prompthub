@@ -1,0 +1,411 @@
+/* ===== Reset & Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f0f13;
+    color: #e2e2e8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background-color: #13131a;
+    border-bottom: 1px solid #1e1e2e;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #e2e2e8;
+}
+
+.navbar .logo span {
+    color: #7c5cfc;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.navbar ul a {
+    font-size: 0.95rem;
+    color: #aaa;
+    transition: color 0.2s;
+}
+
+.navbar ul a:hover {
+    color: #e2e2e8;
+}
+
+.nav-cta {
+    background-color: #7c5cfc;
+    color: #fff !important;
+    padding: 9px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.2s !important;
+}
+
+.nav-cta:hover {
+    background-color: #6a48e8 !important;
+    color: #fff !important;
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+    display: inline-block;
+    background-color: #7c5cfc;
+    color: #fff;
+    padding: 13px 30px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover {
+    background-color: #6a48e8;
+    transform: translateY(-1px);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    background: linear-gradient(135deg, #13131a 0%, #1a1035 50%, #0f0f13 100%);
+    padding: 100px 32px 90px;
+    text-align: center;
+    border-bottom: 1px solid #1e1e2e;
+}
+
+.hero-content {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #7c5cfc, #3b9eff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #888;
+    line-height: 1.7;
+    margin-bottom: 36px;
+}
+
+/* ===== Section Title ===== */
+.section-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 32px;
+    color: #e2e2e8;
+}
+
+/* ===== Categories Section ===== */
+.categories {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 32px;
+}
+
+/* ===== Cards Grid (shared) ===== */
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* ===== Category Cards ===== */
+.category-card {
+    flex: 1 1 160px;
+    background-color: #13131a;
+    border: 1px solid #1e1e2e;
+    border-radius: 12px;
+    padding: 28px 22px;
+    text-align: center;
+    transition: border-color 0.2s, transform 0.2s;
+    cursor: default;
+}
+
+.category-card:hover {
+    border-color: #7c5cfc;
+    transform: translateY(-3px);
+}
+
+.cat-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.category-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #e2e2e8;
+}
+
+.category-card p {
+    font-size: 0.82rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* ===== Featured Prompts ===== */
+.featured {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 32px 80px;
+}
+
+.prompt-card {
+    flex: 1 1 280px;
+    background-color: #13131a;
+    border: 1px solid #1e1e2e;
+    border-radius: 12px;
+    padding: 28px 24px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.prompt-card:hover {
+    border-color: #3b9eff;
+    transform: translateY(-3px);
+}
+
+.tag {
+    display: inline-block;
+    background-color: #1a1035;
+    color: #7c5cfc;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    border: 1px solid #2a1a5e;
+}
+
+.prompt-card h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #e2e2e8;
+}
+
+.prompt-card p {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* author line at the bottom of each dynamic card */
+.card-footer {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #1e1e2e;
+}
+
+.card-author {
+    font-size: 0.78rem;
+    color: #555;
+    font-style: italic;
+}
+
+/* shown when promptFiles/ is empty */
+.no-prompts {
+    color: #555;
+    font-size: 0.95rem;
+    padding: 20px 0;
+}
+
+/* ===== Share Form Section ===== */
+.form-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 70px 24px 80px;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 520px;
+}
+
+.form-wrapper h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.form-sub {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.field {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #aaa;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    background-color: #13131a;
+    border: 1px solid #1e1e2e;
+    border-radius: 10px;
+    padding: 13px 16px;
+    font-size: 0.95rem;
+    color: #e2e2e8;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #7c5cfc;
+}
+
+select option {
+    background-color: #13131a;
+    color: #e2e2e8;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* ===== Center Page (submitted + error) ===== */
+.center-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 24px;
+}
+
+.success-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #1a1035;
+    border: 2px solid #7c5cfc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: #7c5cfc;
+    margin-bottom: 28px;
+}
+
+.center-page h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.sub-msg {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 36px;
+}
+
+/* ===== 404 Page ===== */
+.error-code {
+    font-size: 7rem;
+    font-weight: 800;
+    color: #1e1e2e;
+    line-height: 1;
+    margin-bottom: 18px;
+}
+
+/* ===== Footer ===== */
+.footer {
+    background-color: #13131a;
+    border-top: 1px solid #1e1e2e;
+    text-align: center;
+    padding: 24px 32px;
+    font-size: 0.85rem;
+    color: #444;
+}
+
+.footer .heart {
+    color: #7c5cfc;
+}
+
+/* ===== Simple Responsive ===== */
+@media (max-width: 700px) {
+    .navbar nav {
+        flex-direction: column;
+        gap: 14px;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 70px 20px 60px;
+    }
+
+    .category-card {
+        flex: 1 1 140px;
+    }
+
+    .prompt-card {
+        flex: 1 1 100%;
+    }
+}
